@@ -1,5 +1,5 @@
 name: pipeline de pruebas para calculadora operaciones basicas
-on: [push]
+on: [push] #se iniciara hacer un push
 
 jobs:
   pruebas:
@@ -16,3 +16,4 @@ jobs:
     - name: Run tests
       run: |
         python pruebascalculadora.py
+
